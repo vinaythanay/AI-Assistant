@@ -1,0 +1,26 @@
+opencv-python==4.8.1.78
+mss==6.1.0
+pyautogui==0.9.54
+speechrecognition==3.10.0
+pyttsx3==2.90
+mediapipe==0.10.7
+numpy==1.24.3
+Pillow>=10.0.1
+pyaudio>=0.2.11
+pynput>=1.7.6
+
+# Optional: AI Workflow Analysis (choose one or both)
+# For Google Gemini:
+# google-generativeai>=0.3.0
+# For OpenAI ChatGPT:
+# openai>=1.0.0
+
+# For .env file support (recommended for API keys)
+python-dotenv>=1.0.0
+
+# For UI element recognition (optional but recommended)
+pytesseract>=0.3.10
+opencv-python>=4.8.0
+
+# For YAML workflow files
+PyYAML>=6.0

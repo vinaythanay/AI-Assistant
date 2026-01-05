@@ -1,0 +1,17 @@
+{
+  "retention_policies": {
+    "screenshots": 7,
+    "recordings": 14,
+    "audio": 30,
+    "transcriptions": 30,
+    "workflows": 365,
+    "logs": 7
+  },
+  "size_limits": {
+    "screenshots": 1000,
+    "recordings": 5000,
+    "audio": 2000,
+    "total": 10000
+  },
+  "last_cleanup": "2025-10-28T23:35:10.698629"
+}
